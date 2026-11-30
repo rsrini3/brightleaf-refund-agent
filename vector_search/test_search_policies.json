@@ -1,0 +1,5 @@
+{
+  "warehouse_id": "72206d38995f429c",
+  "wait_timeout": "30s",
+  "statement": "SELECT chunk_id, section_title, left(content, 80) AS preview FROM workspace.brightleaf.search_policies('Can I get a refund on BH-VASE-001?')"
+}

@@ -1,0 +1,5 @@
+{
+  "warehouse_id": "72206d38995f429c",
+  "wait_timeout": "30s",
+  "statement": "SELECT chunk_id, section_title, search_score FROM vector_search(index => 'workspace.brightleaf.policy_chunks_index', query_text => 'Can I get a refund on BH-VASE-001?', query_type => 'HYBRID', num_results => 5)"
+}
